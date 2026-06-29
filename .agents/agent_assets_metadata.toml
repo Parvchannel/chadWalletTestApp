@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "XIefeSBrytlsMwNGA588j"
+uri = "file://chadwallet-app.tar.gz"
+type = "unspecified"
+title = "ChadWallet — Pre-built (Windows-ready)"
